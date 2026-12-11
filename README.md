@@ -80,6 +80,6 @@ Quantitative/Quanlitative Analyst and Researcher with expertise in converting co
 ## Professional Identity & Verification
 
 - **LinkedIn:** [linkedin.com/in/ajibola-odeyemi-6b6502381](https://www.linkedin.com/in/ajibola-odeyemi-6b6502381)
-- **ORCID:** [orcid.org/0009-0005-7281-2287](https://orcid.org/0009-0005-7281-2287)
+- **ORCID:** [orcid.org/0009-0007-9924-1216](https://orcid.org/0009-0007-9924-1216)
 - **Email:** ajibolayomide@gmail.com
 
